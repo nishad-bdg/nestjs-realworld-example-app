@@ -4,10 +4,10 @@
   "description": "[![Build Status](https://travis-ci.org/anishkny/node-express-realworld-example-app.svg?branch=master)](https://travis-ci.org/anishkny/node-express-realworld-example-app)",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "start:watch": "nodemon",
+    "start": "node init && node index.js",
+    "start:watch": "node init && nodemon",
     "prestart:prod": "tsc",
-    "start:prod": "node dist/main.js",
+    "start:prod": "node init && node dist/main.js",
     "test": "jest --config=jest.json",
     "test:watch": "jest --watch --config=jest.json",
     "test:coverage": "jest --config=jest.json --coverage --coverageDirectory=coverage"
@@ -38,6 +38,7 @@
     "crypto-js": "^4.0.0",
     "jsonwebtoken": "^8.5.1",
     "mysql": "^2.18.1",
+    "node-fetch": "^3.3.2",
     "passport-jwt": "^4.0.0",
     "reflect-metadata": "^0.1.13",
     "rxjs": "^6.5.5",
